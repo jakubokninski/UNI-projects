@@ -18,12 +18,5 @@ Pair project. Co-author names and all student ID numbers were removed from the r
 
 ## Files
 
-- `main.tex`: LaTeX source of the report
 - `*.png`: figures: simulated signals, estimates, MSE(λ), estimation error
-- `report.pdf`: compiled report (Polish)
-
-## How to run
-
-```bash
-tectonic main.tex   # or pdflatex
-```
+- `report.pdf`: report (Polish)

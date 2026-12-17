@@ -9,7 +9,7 @@ Each course has its own folder, and each project folder has a README with the go
 | [Data Structures](data-structures/) | array list and linked lists, priority queue, hash maps | C++ (OOP) |
 | [Algorithm Design](algorithms/) | sorting algorithms, Bellman-Ford, tic-tac-toe with minimax | C++ |
 | [Signals and Digital Images](signals-and-images/) | NumPy basics, interpolation and image scaling, convolution and demosaicing | Python, NumPy, SciPy |
-| [Adaptive Control](adaptive-control/) | moving-average estimator, recursive least squares (RLS) | Python, NumPy, LaTeX |
+| [Adaptive Control](adaptive-control/) | moving-average estimator, recursive least squares (RLS) | Python, NumPy |
 | [Modelling and Simulation](modelling-and-simulation/) | thermal model of a building | MATLAB |
 | [Fundamentals of Neural Networks](neural-networks/) | PCB defect classification with a CNN | Python, TensorFlow/Keras |
 | [Embedded Systems](embedded-systems/) | MicroPython programs for ESP8266 (emulated) | Python, MicroPython |
