@@ -1,6 +1,6 @@
 # University projects
 
-Coursework and mini-projects from my B.Eng. studies in **Automation and Computer Systems** (*Informatyczne Systemy Automatyki*) at **Wrocław University of Science and Technology**.
+Coursework and mini-projects from my B.Eng. studies in **IT Automation Systems** (*Informatyczne Systemy Automatyki*), specialisation: Information Technology Applications, at **Wrocław University of Science and Technology**.
 
 Each course has its own folder, and each project folder has a README with the goal, method, key results and how to run it. Reports are in Polish; code comments are mostly Polish too.
 
