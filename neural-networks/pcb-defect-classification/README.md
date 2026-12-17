@@ -12,5 +12,4 @@ Pair project; I built the data pipeline and the model. Co-author names and all s
 ## Files
 
 - `report.pdf`: full stage-1 report with code listings (Polish)
-- `notatka_etap1_6_klas.tex, summary-note.pdf`: short summary note and its LaTeX source
 - `*.png`: class examples, patch-size choice, learning curves, confusion matrix, per-class accuracy
