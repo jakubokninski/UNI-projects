@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+build/
+cmake-build-*/
+*.exe
+*.o
+*.out
+extern/
+imgui.ini
+figures/
+/data-structures/01-array-and-linked-lists/results.csv
+*.aux
+*.log
+*.toc
+*.synctex.gz
